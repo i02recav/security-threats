@@ -27,8 +27,8 @@ jobs:
         if: success()
         uses: ihiroky/archive-action@v1
         with:
-          path: .
-          output: security-threats-safe.zip
+          root_dir: .
+          file_path: security-threats-safe.zip
 
       - name: Upload ZIP artifact
         if: success()
